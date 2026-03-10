@@ -1,0 +1,5 @@
+button to get back selection view
+legalise the lut to bt709
+16bit
+multiple image selection
+save and save-as
